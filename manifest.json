@@ -1,0 +1,11 @@
+{
+  "name": "MamaBella Clothing",
+  "short_name": "MamaBella",
+  "description": "MamaBella premium clothing collection",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf9f6",
+  "theme_color": "#111111",
+  "icons": []
+}
